@@ -746,12 +746,14 @@ const UnitConversionRule unitConversionTable[] = {
 
   { UNIT_MILLILITERS, UNIT_FLOZ,                   100,  2957},
 
-  { UNIT_RADIANS, UNIT_DEGREE,                    4068,    71}, // 1 rad = 57.29578 deg 
-  { UNIT_DEGREE, UNIT_RADIANS,                      71,  4068}, // 1 deg = 0.0174533 rad 
 
-  { 0, 0, 0, 0}   // termination
+
+  { UNIT_RADIANS, UNIT_DEGREE,                   10000,   175}, // 1 rad = 57.29578 deg
+  { UNIT_DEGREE, UNIT_RADIANS,                     175, 10000}, // 1 deg = ‪0,0174533‬ rad
+
+{ 0, 0, 0, 0}   // termination
 };
-
+ 
 // The MAX precision used in sensors is 3..support up to Prec4. 
 const int16_t power10[] = { 1, 10, 100, 1000, 10000 };
 
